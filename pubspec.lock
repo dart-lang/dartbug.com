@@ -189,10 +189,10 @@ packages:
     dependency: "direct main"
     description:
       name: google_cloud_shelf
-      sha256: b68e617bc4cd886a393406b90084255dec248005725d12c37a40c39eb2527aef
+      sha256: "83d387541e9f58df539e7e361caa588546c7ab531297e413da547e82de3e44a4"
       url: "https://pub.dev"
     source: hosted
-    version: "0.6.0+2"
+    version: "0.6.1"
   google_identity_services_web:
     dependency: transitive
     description:
